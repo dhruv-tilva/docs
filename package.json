@@ -1,7 +1,7 @@
 {
   "scripts": {
-    "dev": "vitepress dev src",
-    "build": "vitepress build src",
+    "dev": "node init && vitepress dev src",
+    "build": "node init && vitepress build src",
     "serve": "vitepress serve src"
   },
   "dependencies": {
