@@ -6,9 +6,9 @@
     "vuepress": "^1.5.4"
   },
   "scripts": {
-    "dev": "yarn serve",
+    "dev": "node init && yarn serve",
     "serve": "vuepress dev src",
-    "build": "vuepress build src"
+    "build": "node init && vuepress build src"
   },
   "dependencies": {
     "@docsearch/css": "^1.0.0-alpha.27",
